@@ -46,7 +46,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 ## Assistance Declaration
-### Milestone 2
-I used AI as a learning and debugging tool to help me understand how to preprocess my data and create the baseline model by asking it to explain code examples from lecture slides, documentation, and key concepts.
-### Milestone 3
-I used AI as a learning and debugging tool to help me understand the differences between various types of models by asking it to explain documentation and analysis criteria.
+To complete this portfolio project, I had assistance from a variety of sources. I reviewed lecture slides to understand core concepts and code related to data analysis and preprocessing, to determine which models to test and why, and to help me evaluate the models. I also referenced several websites, primarily GeeksforGeeks and w3schools, for aid in writing code for the models, distinguishing between the hyperparameters, and understanding the differences between the models. I also used scikit-learn’s documentation as a reference for code and explanation of model parameters. Finally, I used AI as a tool to clear any confusions I had related to code and concepts and to help me debug my code.
+
+## Video Explanation
+YouTube: https://youtu.be/LUEFwDsY3zg
